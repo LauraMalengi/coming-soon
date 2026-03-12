@@ -1,0 +1,131 @@
+body, html{
+height:100%;
+margin:0;
+    font-family: 'Raleway';
+    font-style: normal;
+    font-weight: 400;
+    src: url(https://fonts.gstatic.com/s/raleway/v37/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVvaorCFPrEHJA.woff2) format('woff2');
+    unicode-range: U +0460 -052F, U +1C80 -1C8A, U +20B4, U +2DE0 -2DFF, U + A640-A69F, U + FE2E-FE2F;
+color:white;
+}
+
+.bgimg{
+background-image:url(img/forestbridge.jpg);
+height:100%;
+background-position:center;
+background-size:cover;
+position:relative;
+}
+
+.logo{
+position:absolute;
+top:20px;
+left:20px;
+font-size:24px;
+font-weight:bold;
+}
+
+.middle{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%, -50%);
+text-align:center;
+width:90%;
+}
+
+
+.middle h1{
+font-size:60px;
+letter-spacing:5px;
+}
+
+
+.middle hr{
+width:15%;
+border:0.1px solid white;
+}
+
+
+.middle p{
+font-size:20px;
+}
+
+
+.link{
+position:absolute;
+bottom:20px;
+left:20px;
+font-size:14px;
+}
+
+.link a{
+color:white;
+}
+
+
+@media (max-width:768px){
+
+.middle h1{
+font-size:40px;
+}
+
+.middle p{
+font-size:18px;
+}
+
+.logo{
+font-size:20px;
+}
+
+}
+
+
+
+@media (max-width:480px){
+
+.middle h1{
+font-size:28px;
+}
+
+.middle p{
+font-size:16px;
+}
+
+.logo{
+font-size:18px;
+}
+
+.link{
+font-size:12px;
+}
+
+.middle hr{
+width:70%;
+}
+
+@media (max-width:320px){
+
+.middle h1{
+font-size:20px;
+letter-spacing:2px;
+}
+
+.middle p{
+font-size:12px;
+}
+
+.logo{
+font-size:14px;
+}
+
+.link{
+font-size:10px;
+}
+
+.middle hr{
+width:80%;
+}
+
+}
+}
